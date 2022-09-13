@@ -39,7 +39,6 @@ sudo dnf install make gcc python3 glew-devel SDL2-devel
 ### Fedora - targeting 32 bits
 ```
 sudo dnf install python3.i686 glew-devel.i686 SDL2-devel.i686
-
 ```
 ### Arch Linux
 There is an AUR package (courtesy of @narukeh) avaliable under the name [sm64pc-git](https://aur.archlinux.org/packages/sm64pc-git/). Install it using your AUR helper of choice.
